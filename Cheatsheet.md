@@ -8,3 +8,4 @@ to run tests: type:
 to update the snapshot tests, type:
 `npm test -- -u`
 
+to open code in visual studio code, type `code .`
