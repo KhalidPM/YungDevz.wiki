@@ -4,3 +4,6 @@
 
 ## Testing
 [Writing Tests for Redux](https://redux.js.org/recipes/writing-tests)
+
+## Design Guidelines
+[Fonts and Typography Guidelines](https://medium.muz.li/typography-in-mobile-design-15-best-practices-to-excellent-ui-5eaf18280ad)
