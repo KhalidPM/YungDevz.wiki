@@ -1,6 +1,4 @@
 # Welcome Flow
-***
-
 ## Teacher Welcome Page
 1. User name, email, and password fields
   * Valid inputs
